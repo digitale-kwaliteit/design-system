@@ -1,0 +1,3 @@
+import{j as s}from"./jsx-runtime-BYYWji4R.js";import"./index-ClcD9ViR.js";import"./_commonjsHelpers-Cpj98o6Y.js";function u({className:n,type:a="button",children:i,...m}){const c=["gov-ds-button",n].filter(Boolean).join(" ");return s.jsx("button",{className:c,type:a,...m,children:i})}const x={title:"Componenten/Smoke Demo (React)"},t={render:()=>s.jsx(u,{children:"Primair"})};var e,o,r;t.parameters={...t.parameters,docs:{...(e=t.parameters)==null?void 0:e.docs,source:{originalSource:`{
+  render: () => <Button>Primair</Button>
+}`,...(r=(o=t.parameters)==null?void 0:o.docs)==null?void 0:r.source}}};const B=["Basis"];export{t as Basis,B as __namedExportsOrder,x as default};

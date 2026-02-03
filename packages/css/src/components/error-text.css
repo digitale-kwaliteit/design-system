@@ -1,0 +1,5 @@
+.gov-errortext {
+  margin: 0;
+  color: var(--component-form-error-text);
+  font-size: 0.875rem;
+}

@@ -1,0 +1,39 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Getting Started/React" />
+
+# Getting started – React
+
+## Install
+
+```bash
+npm i @gov-ds/react @gov-ds/css @gov-ds/tokens
+```
+
+## Styles importeren
+
+```tsx
+import '@gov-ds/react/styles.css';
+```
+
+## Voorbeeld
+
+```tsx
+import { ErrorSummary, FormField, TextInput } from '@gov-ds/react';
+
+const errors = [
+  { id: 'e1', fieldId: 'email', message: 'Vul een geldig e-mailadres in.' },
+];
+
+<>
+  <ErrorSummary errors={errors} />
+  <FormField
+    id="email"
+    label="E-mailadres"
+    helpText="We gebruiken dit alleen voor bevestiging."
+    errorText="Vul een geldig e-mailadres in."
+  >
+    <TextInput type="email" />
+  </FormField>
+</>;
+```

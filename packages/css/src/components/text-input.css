@@ -1,0 +1,37 @@
+.gov-input {
+  font: inherit;
+  color: var(--component-input-text-default);
+  border: 1px solid var(--component-input-border-default);
+  border-radius: var(--component-input-radius);
+  padding: var(--component-input-padding-y) var(--component-input-padding-x);
+  background: var(--component-input-background-default);
+}
+
+.gov-input::placeholder {
+  color: var(--component-input-text-placeholder);
+}
+
+.gov-input:hover:not(:disabled):not([readonly]) {
+  border-color: var(--component-input-border-hover);
+}
+
+.gov-input:focus-visible {
+  outline: calc(var(--component-input-focus-width) * 1px) solid
+    var(--component-input-focus-ring);
+  outline-offset: var(--component-input-focus-offset);
+}
+
+.gov-input[aria-invalid="true"] {
+  border-color: var(--component-input-border-error);
+}
+
+.gov-input:disabled {
+  background: var(--component-input-background-disabled);
+  color: var(--component-input-text-disabled);
+  cursor: not-allowed;
+  opacity: var(--primitives-opacity-disabled);
+}
+
+.gov-input:read-only {
+  background: var(--component-input-background-readonly);
+}

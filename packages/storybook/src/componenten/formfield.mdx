@@ -1,0 +1,49 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Componenten/FormField" />
+
+# FormField
+
+Wrapper die label, helptekst, input en fouttekst consistent samenbrengt.
+
+## How to use in CMS
+
+```html
+<div class="gov-form-field gov-form-field--error">
+  <label class="gov-label" for="postcode">Postcode</label>
+  <p class="gov-helptext" id="postcode-help">Bijvoorbeeld 1234 AB</p>
+  <input
+    class="gov-input"
+    id="postcode"
+    name="postcode"
+    aria-describedby="postcode-help postcode-error"
+    aria-invalid="true"
+  />
+  <p class="gov-errortext" id="postcode-error">Vul een geldige postcode in.</p>
+</div>
+```
+
+## How to use in React
+
+```tsx
+import { FormField, TextInput } from '@gov-ds/react';
+import '@gov-ds/react/styles.css';
+
+<FormField
+  id="postcode"
+  label="Postcode"
+  helpText="Bijvoorbeeld 1234 AB"
+  errorText="Vul een geldige postcode in."
+>
+  <TextInput />
+</FormField>;
+```
+
+## Tokens gebruikt
+
+- `--component-form-layout-field-gap`
+- `--component-form-layout-error-gap`
+- `--component-form-error-border`
+- `--component-form-error-text`
+- `--component-form-label-text`
+- `--component-form-label-required-mark`

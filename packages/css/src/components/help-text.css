@@ -1,0 +1,5 @@
+.gov-helptext {
+  margin: 0;
+  color: var(--component-form-helper-text);
+  font-size: 0.875rem;
+}

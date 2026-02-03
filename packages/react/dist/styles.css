@@ -1,0 +1,193 @@
+@import "@gov-ds/tokens/tokens.css";
+
+/* ./components/button.css */
+.gov-ds-button {
+  font: inherit;
+  color: var(--component-button-primary-text-default);
+  background: var(--component-button-primary-background-default);
+  border: 1px solid var(--component-button-primary-background-default);
+  border-radius: var(--component-button-radius);
+  padding: var(--component-button-padding-y) var(--component-button-padding-x);
+  cursor: pointer;
+}
+
+.gov-ds-button:hover {
+  background: var(--component-button-primary-background-hover);
+  border-color: var(--component-button-primary-background-hover);
+}
+
+.gov-ds-button:disabled {
+  background: var(--component-button-primary-background-disabled);
+  border-color: var(--component-button-primary-background-disabled);
+  color: var(--component-button-primary-text-disabled);
+  cursor: not-allowed;
+  opacity: var(--primitives-opacity-disabled);
+}
+
+.gov-ds-button:focus-visible {
+  outline: calc(var(--component-button-focus-width) * 1px) solid
+    var(--component-button-focus-ring);
+  outline-offset: var(--component-button-focus-offset);
+}
+
+
+/* ./components/label.css */
+.gov-label {
+  font-weight: 600;
+  color: var(--component-form-label-text);
+}
+
+.gov-label__required {
+  margin-left: 0.25rem;
+  color: var(--component-form-label-required-mark);
+  font-weight: 400;
+}
+
+
+/* ./components/help-text.css */
+.gov-helptext {
+  margin: 0;
+  color: var(--component-form-helper-text);
+  font-size: 0.875rem;
+}
+
+
+/* ./components/error-text.css */
+.gov-errortext {
+  margin: 0;
+  color: var(--component-form-error-text);
+  font-size: 0.875rem;
+}
+
+
+/* ./components/text-input.css */
+.gov-input {
+  font: inherit;
+  color: var(--component-input-text-default);
+  border: 1px solid var(--component-input-border-default);
+  border-radius: var(--component-input-radius);
+  padding: var(--component-input-padding-y) var(--component-input-padding-x);
+  background: var(--component-input-background-default);
+}
+
+.gov-input::placeholder {
+  color: var(--component-input-text-placeholder);
+}
+
+.gov-input:hover:not(:disabled):not([readonly]) {
+  border-color: var(--component-input-border-hover);
+}
+
+.gov-input:focus-visible {
+  outline: calc(var(--component-input-focus-width) * 1px) solid
+    var(--component-input-focus-ring);
+  outline-offset: var(--component-input-focus-offset);
+}
+
+.gov-input[aria-invalid="true"] {
+  border-color: var(--component-input-border-error);
+}
+
+.gov-input:disabled {
+  background: var(--component-input-background-disabled);
+  color: var(--component-input-text-disabled);
+  cursor: not-allowed;
+  opacity: var(--primitives-opacity-disabled);
+}
+
+.gov-input:read-only {
+  background: var(--component-input-background-readonly);
+}
+
+
+/* ./components/form-field.css */
+.gov-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--component-form-layout-error-gap);
+  margin-bottom: var(--component-form-layout-field-gap);
+}
+
+.gov-form-field--error .gov-input {
+  border-color: var(--component-form-error-border);
+}
+
+.gov-form-field--error .gov-label {
+  color: var(--component-form-error-text);
+}
+
+
+/* ./components/error-summary.css */
+.gov-error-summary {
+  border: 2px solid var(--semantic-error-inline-border);
+  background: var(--semantic-surface-subtle);
+  padding: var(--primitives-space-16);
+  border-radius: var(--primitives-radius-8);
+}
+
+.gov-error-summary:focus {
+  outline: calc(var(--semantic-focus-width) * 1px) solid var(--semantic-focus-ring);
+  outline-offset: var(--semantic-focus-offset);
+}
+
+.gov-error-summary__title {
+  margin: 0 0 var(--primitives-space-8) 0;
+  font-size: 1.125rem;
+  color: var(--semantic-error-inline-text);
+}
+
+.gov-error-summary__list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.gov-error-summary__list a {
+  color: var(--semantic-text-default);
+}
+
+
+/* ./components/link.css */
+/* link component styles (placeholder) */
+
+
+/* ./components/textfield.css */
+/* textfield component styles (placeholder) */
+
+
+/* ./components/checkbox.css */
+/* checkbox component styles (placeholder) */
+
+
+/* ./components/radio.css */
+/* radio component styles (placeholder) */
+
+
+/* ./components/select.css */
+/* select component styles (placeholder) */
+
+
+/* ./components/alert.css */
+/* alert component styles (placeholder) */
+
+
+/* ./components/card.css */
+/* card component styles (placeholder) */
+
+
+/* ./components/tabs.css */
+/* tabs component styles (placeholder) */
+
+
+/* ./patterns/secure-ui.css */
+/* Secure UI pattern styles (placeholder) */
+
+
+
+:root {
+  color-scheme: light;
+}
+
+.gov-ds-focus-ring {
+  outline: calc(var(--semantic-focus-width) * 1px) solid var(--semantic-focus-ring);
+  outline-offset: var(--semantic-focus-offset);
+}

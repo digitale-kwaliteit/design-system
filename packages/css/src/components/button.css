@@ -1,0 +1,28 @@
+.gov-ds-button {
+  font: inherit;
+  color: var(--component-button-primary-text-default);
+  background: var(--component-button-primary-background-default);
+  border: 1px solid var(--component-button-primary-background-default);
+  border-radius: var(--component-button-radius);
+  padding: var(--component-button-padding-y) var(--component-button-padding-x);
+  cursor: pointer;
+}
+
+.gov-ds-button:hover {
+  background: var(--component-button-primary-background-hover);
+  border-color: var(--component-button-primary-background-hover);
+}
+
+.gov-ds-button:disabled {
+  background: var(--component-button-primary-background-disabled);
+  border-color: var(--component-button-primary-background-disabled);
+  color: var(--component-button-primary-text-disabled);
+  cursor: not-allowed;
+  opacity: var(--primitives-opacity-disabled);
+}
+
+.gov-ds-button:focus-visible {
+  outline: calc(var(--component-button-focus-width) * 1px) solid
+    var(--component-button-focus-ring);
+  outline-offset: var(--component-button-focus-offset);
+}

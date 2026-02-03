@@ -1,0 +1,26 @@
+.gov-error-summary {
+  border: 2px solid var(--semantic-error-inline-border);
+  background: var(--semantic-surface-subtle);
+  padding: var(--primitives-space-16);
+  border-radius: var(--primitives-radius-8);
+}
+
+.gov-error-summary:focus {
+  outline: calc(var(--semantic-focus-width) * 1px) solid var(--semantic-focus-ring);
+  outline-offset: var(--semantic-focus-offset);
+}
+
+.gov-error-summary__title {
+  margin: 0 0 var(--primitives-space-8) 0;
+  font-size: 1.125rem;
+  color: var(--semantic-error-inline-text);
+}
+
+.gov-error-summary__list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.gov-error-summary__list a {
+  color: var(--semantic-text-default);
+}

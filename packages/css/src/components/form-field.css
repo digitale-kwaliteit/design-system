@@ -1,0 +1,14 @@
+.gov-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--component-form-layout-error-gap);
+  margin-bottom: var(--component-form-layout-field-gap);
+}
+
+.gov-form-field--error .gov-input {
+  border-color: var(--component-form-error-border);
+}
+
+.gov-form-field--error .gov-label {
+  color: var(--component-form-error-text);
+}

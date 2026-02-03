@@ -1,0 +1,51 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Getting Started/CMS" />
+
+# Getting started – CMS
+
+## Kopieer dit in je CMS template
+
+```html
+<link rel="stylesheet" href="/path/to/@gov-ds/tokens/tokens.css" />
+<link rel="stylesheet" href="/path/to/@gov-ds/css/index.css" />
+```
+
+## Gebruik deze classes
+
+- `.gov-form-field`
+- `.gov-label`
+- `.gov-input`
+- `.gov-helptext`
+- `.gov-errortext`
+- `.gov-error-summary`
+
+## Voorbeeld FormField + ErrorSummary
+
+```html
+<div class="gov-error-summary" role="alert" aria-labelledby="error-title" tabindex="-1">
+  <h2 id="error-title" class="gov-error-summary__title">Controleer de invoer</h2>
+  <ul class="gov-error-summary__list">
+    <li><a href="#email">Vul een geldig e-mailadres in.</a></li>
+    <li><a href="#postcode">Vul een geldige postcode in.</a></li>
+  </ul>
+</div>
+
+<div class="gov-form-field gov-form-field--error">
+  <label class="gov-label" for="email">E-mailadres</label>
+  <p class="gov-helptext" id="email-help">We gebruiken dit alleen voor bevestiging.</p>
+  <input
+    class="gov-input"
+    id="email"
+    name="email"
+    type="email"
+    aria-describedby="email-help email-error"
+    aria-invalid="true"
+  />
+  <p class="gov-errortext" id="email-error">Vul een geldig e-mailadres in.</p>
+</div>
+
+<script>
+  document.querySelector('.gov-error-summary')?.focus();
+</script>
+```

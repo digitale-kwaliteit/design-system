@@ -1,0 +1,10 @@
+.gov-label {
+  font-weight: 600;
+  color: var(--component-form-label-text);
+}
+
+.gov-label__required {
+  margin-left: 0.25rem;
+  color: var(--component-form-label-required-mark);
+  font-weight: 400;
+}

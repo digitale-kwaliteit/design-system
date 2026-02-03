@@ -1,0 +1,70 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Componenten/TextInput" />
+
+# TextInput
+
+Basis‑input voor vrije tekst. Gebruik binnen `FormField` voor consistente label‑ en foutafhandeling.
+
+## Gebruik
+
+- Gebruik voor korte vrije tekst (naam, plaats, e‑mail).
+- Gebruik passende `type` attributen (bijv. `email`, `tel`).
+
+## How to use in CMS
+
+```html
+<div class="gov-form-field">
+  <label class="gov-label" for="email">E-mailadres</label>
+  <p class="gov-helptext" id="email-help">We gebruiken dit alleen voor bevestiging.</p>
+  <input
+    class="gov-input"
+    id="email"
+    name="email"
+    type="email"
+    aria-describedby="email-help"
+  />
+</div>
+```
+
+## How to use in React
+
+```tsx
+import { FormField, TextInput } from '@gov-ds/react';
+import '@gov-ds/react/styles.css';
+
+<FormField id="email" label="E-mailadres" helpText="We gebruiken dit alleen voor bevestiging.">
+  <TextInput type="email" />
+</FormField>;
+```
+
+## Tokens gebruikt
+
+- `--component-input-radius`
+- `--component-input-padding-x`
+- `--component-input-padding-y`
+- `--component-input-background-default`
+- `--component-input-background-readonly`
+- `--component-input-background-disabled`
+- `--component-input-text-default`
+- `--component-input-text-placeholder`
+- `--component-input-text-disabled`
+- `--component-input-border-default`
+- `--component-input-border-hover`
+- `--component-input-border-focus`
+- `--component-input-border-error`
+- `--component-input-focus-ring`
+- `--component-input-focus-width`
+- `--component-input-focus-offset`
+- `--primitives-opacity-disabled`
+
+## Microcopy (NL overheid stijl)
+
+- Help: "We gebruiken dit alleen voor bevestiging."
+- Error: "Vul een geldig e-mailadres in."
+- Label: "E-mailadres"
+
+## Threat-aware notes
+
+- Gebruik neutrale fouten om account‑enumeration te voorkomen.
+- Geef geen technische validatieregels prijs.

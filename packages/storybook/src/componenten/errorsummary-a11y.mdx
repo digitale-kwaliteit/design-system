@@ -1,0 +1,31 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Componenten/ErrorSummary/Toegankelijkheid (WCAG/EN301549)" />
+
+# Toegankelijkheid — ErrorSummary
+
+## WCAG 2.2 AA mapping (met testcases)
+
+- **3.3.1 Error Identification**
+  - Test: errors staan in summary én bij velden.
+- **3.3.3 Error Suggestion**
+  - Test: foutmelding bevat herstel‑instructie.
+- **2.4.3 Focus Order**
+  - Test: na submit met errors krijgt summary focus (`tabindex=-1` + `focus()`).
+- **4.1.3 Status Messages**
+  - Test: summary wordt aangekondigd via `role="alert"`.
+
+## EN 301 549 mapping (indicatief)
+
+- **9.3.3.1**, **9.3.3.3**, **9.2.4.3**, **9.4.1.3**
+
+## Keyboard spec
+
+- Focus komt op de summary na submit.
+- `Tab` doorloopt de foutlinks.
+- `Enter` op link springt naar het veld en zet focus op het veld.
+
+## ARIA spec
+
+- `role="alert"` (enige live‑region in het formulier)
+- `aria-labelledby` verwijst naar de titel

@@ -1,0 +1,21 @@
+{
+  "name": "@gov-ds/css",
+  "version": "0.0.0",
+  "private": false,
+  "type": "module",
+  "files": ["dist"],
+  "sideEffects": ["*.css"],
+  "style": "dist/index.css",
+  "exports": {
+    "./index.css": "./dist/index.css"
+  },
+  "dependencies": {
+    "@gov-ds/tokens": "workspace:*"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "lint": "prettier -c src",
+    "format": "prettier -w src",
+    "typecheck": "echo 'No typecheck for CSS'"
+  }
+}

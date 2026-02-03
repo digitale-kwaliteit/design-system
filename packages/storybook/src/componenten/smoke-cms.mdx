@@ -1,0 +1,32 @@
+import { Meta, Canvas, Story, Source } from '@storybook/blocks';
+
+<Meta title="Componenten/Smoke Demo (CMS)" />
+
+# Smoke Demo (CMS)
+
+Een minimale HTML-snippet die `tokens.css` + `index.css` gebruikt (build output van `@gov-ds/tokens` en `@gov-ds/css`).
+
+```html
+<link rel="stylesheet" href="/dist/tokens.css" />
+<link rel="stylesheet" href="/dist/index.css" />
+
+<button class="gov-ds-button">Primair</button>
+```
+
+<Canvas>
+  <Story name="CMS snippet">
+    {() => (
+      <div>
+        <button className="gov-ds-button">Primair</button>
+      </div>
+    )}
+  </Story>
+</Canvas>
+
+<Source
+  language="html"
+  code={`<link rel="stylesheet" href="/dist/tokens.css" />
+<link rel="stylesheet" href="/dist/index.css" />
+
+<button class="gov-ds-button">Primair</button>`}
+/>

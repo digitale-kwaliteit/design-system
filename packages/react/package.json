@@ -1,0 +1,36 @@
+{
+  "name": "@gov-ds/react",
+  "version": "0.0.0",
+  "private": false,
+  "type": "module",
+  "files": ["dist"],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "sideEffects": ["*.css"],
+  "dependencies": {
+    "@gov-ds/css": "workspace:*",
+    "@gov-ds/tokens": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.5"
+  },
+  "scripts": {
+    "build": "tsup && node scripts/copy-css.mjs",
+    "lint": "eslint src --ext .ts,.tsx",
+    "format": "prettier -w src",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  }
+}

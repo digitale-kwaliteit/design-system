@@ -1,0 +1,17 @@
+{
+  "name": "@gov-ds/tokens",
+  "version": "0.0.0",
+  "private": false,
+  "type": "module",
+  "files": ["dist"],
+  "exports": {
+    "./tokens.json": "./dist/tokens.json",
+    "./tokens.css": "./dist/tokens.css"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "lint": "prettier -c src",
+    "format": "prettier -w src",
+    "typecheck": "echo 'No typecheck for tokens'"
+  }
+}
