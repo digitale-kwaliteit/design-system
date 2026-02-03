@@ -6,6 +6,7 @@
   "scripts": {
     "storybook": "storybook dev -p 6006",
     "build": "storybook build -o ../../design-system",
+    "test-storybook": "test-storybook",
     "lint": "echo 'Lint Storybook (placeholder)'",
     "format": "echo 'Format Storybook (placeholder)'",
     "typecheck": "tsc -p tsconfig.json --noEmit"
@@ -23,6 +24,9 @@
     "@storybook/blocks": "8.6.15",
     "@storybook/react": "8.6.15",
     "@storybook/react-vite": "8.6.15",
+    "@storybook/test-runner": "^0.20.0",
+    "@playwright/test": "^1.49.0",
+    "axe-playwright": "^2.1.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "vite": "^5.4.21"
