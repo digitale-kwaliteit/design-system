@@ -22,6 +22,11 @@ Monorepo voor een WCAG 2.2 AA / EN 301 549 compliant design system gericht op Ne
 - `pnpm typecheck`
 - `pnpm storybook`
 
+## Quality Gate (A11y)
+
+Elke push/PR draait automatisch de Storybook test‑runner met axe (WCAG regressie‑check).
+Workflow: `.github/workflows/a11y.yml`.
+
 ## Setup notes
 
 - `pnpm` is not available in this environment by default.
